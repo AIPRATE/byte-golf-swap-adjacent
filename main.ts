@@ -1,1 +1,2 @@
-import f from"fs";let[z]=f.readdirSync("/input");f.writeFileSync("/output/"+z.slice(0,-2)+"out",(""+f.readFileSync("/input/"+z)).replace(/([^\n])([^\n])/gu,"$2$1").replace(/\n?$/,"\n"))
+import f from"fs";let[w]=f.readdirSync("/input");
+f.writeFileSync("/output/"+w.slice(0,-2)+"out",(""+f.readFileSync("/input/"+w)).replace(/([^\n])([^\n])/gu,"$2$1").replace(/\n?$/,"\n"))
